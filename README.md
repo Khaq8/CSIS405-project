@@ -104,8 +104,11 @@ One pair per line, separated by whitespace:
 
 Example inputs.txt:
   6 3
+  
   10 4
+  
   5 2
+  
   8 1
 
 Blank lines are ignored.
