@@ -10,10 +10,10 @@
 
 | Name | Student ID |
 |:-----|:-----------|
-| Khaled Ahmad | S00032746 |
-|  |  |
-|  |  |
-|  |  |
+| Khaled Ahmad    | S00032746 |
+| Yousef Aman     | S00062071 |
+| Nourah Al-Hamdan| S00032629 |
+
 
 ## Project Overview
 
