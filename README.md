@@ -1,4 +1,4 @@
-# 🌐 CSIS405-proj: Chest Drawer Sulotion
+# 🚪 CSIS405-proj: Chest Drawer Sulotion
 
 **Course:** CSIS 405  
 **Semester:** Fall 2026  
@@ -84,7 +84,34 @@ py main.py
 > **Note:** On Windows, use `py` instead of `python` if the command isn't recognized. On some Linux distributions, use `python3` if `python` isn't found. Verify your installation with `python3 --version` or `py --version`.
 
 ---
+## ✨ Features Implemented
+When you run the program, you choose one of two options:
 
+Option 1 - Single Combination
+  - Prompts you to enter n and s manually.
+  - Runs both Brute Force and Dynamic Programming.
+  - Prints the count and execution time for each method.
+
+Option 2 - Batch File Processing
+  - Reads multiple (n, s) pairs from inputs.txt.
+  - Uses Dynamic Programming only.
+  - Writes all results to output.txt.
+
+INPUT FORMAT (inputs.txt)
+--------------------------------------------------------------------------------
+One pair per line, separated by whitespace:
+  n s
+
+Example inputs.txt:
+  6 3
+  10 4
+  5 2
+  8 1
+
+Blank lines are ignored.
+
+OUTPUT FORMAT (output.txt)
+--------------------------------------------------------------------------------
 ---
 
 ## 📂 Project Structure
