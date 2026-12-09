@@ -103,6 +103,7 @@ One pair per line, separated by whitespace:
   n s
 
 Example inputs.txt:
+
   6 3
   
   10 4
