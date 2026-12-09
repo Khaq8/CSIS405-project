@@ -113,8 +113,11 @@ Blank lines are ignored.
 OUTPUT FORMAT (output.txt)
 --------------------------------------------------------------------------------
 n=6, s=3 | DP: 9 | Time: 0.003 ms
+
 n=6, s=4 | DP: 6 | Time: 0.004 ms
+
 n=6, s=5 | DP: 1 | Time: 0.004 ms
+
 n=6, s=6 | DP: 1 | Time: 0.005 ms
 
 ---
