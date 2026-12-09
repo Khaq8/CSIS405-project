@@ -1,9 +1,22 @@
-================================================================================
- CHEST DRAWER SECURED COMBINATIONS - README
-================================================================================
+# 🌐 CSIS405-proj: Chest Drawer Sulotion
 
-PROBLEM DESCRIPTION
---------------------------------------------------------------------------------
+**Course:** CSIS 405  
+**Semester:** Fall 2026  
+**Project:** Chest Drawer problem
+
+---
+
+## Team Members
+
+| Name | Student ID |
+|:-----|:-----------|
+| Khaled Ahmad | S00032746 |
+|  |  |
+|  |  |
+|  |  |
+
+## Project Overview
+
 A chest drawer has n drawers stacked vertically. Each drawer is either locked
 or unlocked.
 
@@ -25,8 +38,8 @@ Example:
   n = 6, s = 3
   There are 9 valid configurations.
 
-ALGORITHMS
---------------------------------------------------------------------------------
+### ALGORITHMS
+
 1. Brute Force
    - Enumerates every 2^n possible lock/unlock combination.
    - Checks each combination to count secured drawers.
@@ -40,51 +53,46 @@ ALGORITHMS
    - Runs in O(n * s) time and O(n * s) memory.
    - Recommended for larger inputs.
 
-PROGRAM FEATURES
---------------------------------------------------------------------------------
-When you run the program, you choose one of two options:
+---
 
-Option 1 - Single Combination
-  - Prompts you to enter n and s manually.
-  - Runs both Brute Force and Dynamic Programming.
-  - Prints the count and execution time for each method.
+## Getting Started
 
-Option 2 - Batch File Processing
-  - Reads multiple (n, s) pairs from inputs.txt.
-  - Uses Dynamic Programming only.
-  - Writes all results to output.txt.
+### Prerequisites
 
-INPUT FORMAT (inputs.txt)
---------------------------------------------------------------------------------
-One pair per line, separated by whitespace:
-  n s
+- [Git](https://git-scm.com/downloads)
+- [Python 3.x](https://www.python.org/downloads/)
+> **Note:** No external dependencies required all imports use the Python standard library.
 
-Example inputs.txt:
-  6 3
-  10 4
-  5 2
-  8 1
+### Installation
 
-Blank lines are ignored.
+**Linux / macOS**
 
-OUTPUT FORMAT (output.txt)
---------------------------------------------------------------------------------
-One line per processed input:
-  n=6, s=3 | DP: 9 | Time: 0.012 ms
+```bash
+git clone https://github.com/Khaq8/CSIS405-project.git
+cd CSIS405-project
+python3 main.py
+```
 
-HOW TO RUN
---------------------------------------------------------------------------------
-1. Save the Python code as main.py (or any .py file).
-2. Create inputs.txt in the same folder if you plan to use Option 2.
-3. Run the script:
-       python main.py
-4. Select 1 or 2 from the menu.
+**Windows**
 
-NOTES
---------------------------------------------------------------------------------
-- Brute force becomes slow for n > 22 approximately.
-- DP handles edge cases such as n = 0 or s > n correctly.
-- Make sure inputs.txt exists before choosing Option 2, otherwise the program
-  will report that the file was not found.
+```powershell
+git clone https://github.com/Khaq8/CSIS405-project.git
+cd CSIS405-project
+py main.py
+```
 
-# CSIS405-project
+> **Note:** On Windows, use `py` instead of `python` if the command isn't recognized. On some Linux distributions, use `python3` if `python` isn't found. Verify your installation with `python3 --version` or `py --version`.
+
+---
+
+---
+
+## 📂 Project Structure
+
+```
+CSIS405-proj/
+├── main.py
+├── inputs.txt
+├── output.txt
+└── README.md
+```   
