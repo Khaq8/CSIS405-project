@@ -2,7 +2,7 @@
 
 **Course:** CSIS 405  
 **Semester:** Fall 2026  
-**Project:** Chest Drawer problem
+**Project:** Chest Drawer problem(6)
 
 ---
 
